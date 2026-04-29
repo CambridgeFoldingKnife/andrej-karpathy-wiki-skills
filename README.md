@@ -99,7 +99,7 @@ wiki/
 
 ```bash
 # 方式一：克隆到 .agents/skills/
-git clone https://github.com/your-username/karpathy-wiki.git .agents/skills/karpathy-wiki
+git clone https://github.com/CambridgeFoldingKnife/andrej-karpathy-wiki-skills.git .agents/skills/karpathy-wiki
 
 # 方式二：手动复制
 cp -r karpathy-wiki/ .agents/skills/karpathy-wiki
